@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="us-ascii" standalone="no" ?>
+<WeatherRestrict>
+		 <stadium Name = "lahore"	 	Day = "1" 	Night = "1"	Sunny = "1"	Overcast = "0"	Wet = "0" Normal = "1" Dry ="1" Hard ="1" Damp="0" Dusty="1" Green="1"	Hot = "1" Warm = "1" Cool = "1" Mild = "0" Humid = "0" Texture="adel"/>
+		<stadium Name = "chittagong"			Day = "1" 	Night = "1"	Sunny = "1"	Overcast = "0"	Wet = "0" Normal = "1" Dry ="1" Hard ="1" Damp="0" Dusty="1" Green="1"	Hot = "1" Warm = "1" Cool = "1" Mild = "0" Humid = "0" Texture="brsb"/>
+		<stadium Name = "Asgiriya kandy"	 			Day = "1" 	Night = "0"	Sunny = "1"	Overcast = "1"	Wet = "0" Normal = "1" Dry ="1" Hard ="1" Damp="0" Dusty="1" Green="1"	Hot = "1" Warm = "1" Cool = "1" Mild = "0" Humid = "0" Texture="hbrt"/>
+		<stadium Name = "eden kolkata"	 	Day = "1" 	Night = "1"	Sunny = "1"	Overcast = "1"	Wet = "0" Normal = "1" Dry ="1" Hard ="1" Damp="0" Dusty="1" Green="1"	Hot = "1" Warm = "1" Cool = "1" Mild = "0" Humid = "0" Texture="mbrn"/>
+        <stadium Name = "mirpur dhaka"	 	 		Day = "1" 	Night = "1"	Sunny = "1"	Overcast = "0"	Wet = "0" Normal = "1" Dry ="1" Hard ="1" Damp="0" Dusty="1" Green="1"	Hot = "1" Warm = "1" Cool = "1" Mild = "0" Humid = "0" Texture="prth"/>
+        <stadium Name = "mohali"			Day = "1" 	Night = "1"	Sunny = "1"	Overcast = "1"	Wet = "0" Normal = "1" Dry ="1" Hard ="1" Damp="0" Dusty="1" Green="1"	Hot = "1" Warm = "1" Cool = "1" Mild = "0" Humid = "0" Texture="syd"/>
+       
+	   <stadium Name = "birmingham" 	Day = "1" 	Night = "0"	Sunny = "1"	Overcast = "1"	Wet = "1" Normal = "1" Dry ="0" Hard ="1" Damp="1" Dusty="1" Green="1"	Hot = "0" Warm = "1" Cool = "1" Mild = "1" Humid = "0" Texture="bham"/>
+        <stadium Name = "bristol"				Day = "1" 	Night = "0"	Sunny = "1"	Overcast = "1"	Wet = "1" Normal = "1" Dry ="0" Hard ="1" Damp="1" Dusty="1" Green="1"	Hot = "0" Warm = "1" Cool = "1" Mild = "1" Humid = "0" Texture="bstl"/>
+        <stadium Name = "canterbury"	 	Day = "1" 	Night = "0"	Sunny = "1"	Overcast = "1"	Wet = "1" Normal = "1" Dry ="0" Hard ="1" Damp="1" Dusty="1" Green="1"	Hot = "0" Warm = "1" Cool = "1" Mild = "1" Humid = "0" Texture="cant"/>
+        <stadium Name = "cardiff"	 			Day = "1" 	Night = "0"	Sunny = "1"	Overcast = "1"	Wet = "1" Normal = "1" Dry ="0" Hard ="1" Damp="1" Dusty="1" Green="1"	Hot = "0" Warm = "1" Cool = "1" Mild = "1" Humid = "0" Texture="card"/>
+        <stadium Name = "chelmsford"	 	Day = "1" 	Night = "0"	Sunny = "1"	Overcast = "1"	Wet = "1" Normal = "1" Dry ="0" Hard ="1" Damp="1" Dusty="1" Green="1"	Hot = "0" Warm = "1" Cool = "1" Mild = "1" Humid = "0" Texture="chlm"/>
+        <stadium Name = "chester-le-street" Day = "1" 	Night = "0"	Sunny = "1"	Overcast = "1"	Wet = "1" Normal = "1" Dry ="0" Hard ="1" Damp="1" Dusty="1" Green="1"	Hot = "0" Warm = "1" Cool = "1" Mild = "1" Humid = "0" Texture="strt"/>
+        <stadium Name = "derby"	 	 		Day = "1" 	Night = "0"	Sunny = "1"	Overcast = "1"	Wet = "1" Normal = "1" Dry ="0" Hard ="1" Damp="1" Dusty="1" Green="1"	Hot = "0" Warm = "1" Cool = "1" Mild = "1" Humid = "0" Texture="drby"/>		
+        <stadium Name = "hove"	 	 		Day = "1" 	Night = "0"	Sunny = "1"	Overcast = "1"	Wet = "1" Normal = "1" Dry ="0" Hard ="1" Damp="1" Dusty="1" Green="1"	Hot = "0" Warm = "1" Cool = "1" Mild = "1" Humid = "0" Texture="hove"/>		
+        <stadium Name = "leeds"		 		Day = "1" 	Night = "0"	Sunny = "1"	Overcast = "1"	Wet = "1" Normal = "1" Dry ="0" Hard ="1" Damp="1" Dusty="1" Green="1"	Hot = "0" Warm = "1" Cool = "1" Mild = "1" Humid = "0" Texture="leed"/>
+		<stadium Name = "leicester"	 		Day = "1" 	Night = "0"	Sunny = "1"	Overcast = "1"	Wet = "1" Normal = "1" Dry ="0" Hard ="1" Damp="1" Dusty="1" Green="1"	Hot = "0" Warm = "1" Cool = "1" Mild = "1" Humid = "0" Texture="leic"/>
+        <stadium Name = "lord's"	 			Day = "1" 	Night = "0"	Sunny = "1"	Overcast = "1"	Wet = "1" Normal = "1" Dry ="0" Hard ="1" Damp="1" Dusty="1" Green="1"	Hot = "0" Warm = "1" Cool = "1" Mild = "1" Humid = "0" Texture="lord"/>		
+        <stadium Name = "manchester"	Day = "1" 	Night = "0"	Sunny = "1"	Overcast = "1"	Wet = "1" Normal = "1" Dry ="0" Hard ="1" Damp="1" Dusty="1" Green="1"	Hot = "0" Warm = "1" Cool = "1" Mild = "1" Humid = "0" Texture="man"/>		
+        <stadium Name = "northampton"	Day = "1" 	Night = "0"	Sunny = "1"	Overcast = "1"	Wet = "1" Normal = "1" Dry ="0" Hard ="1" Damp="1" Dusty="1" Green="1"	Hot = "0" Warm = "1" Cool = "1" Mild = "1" Humid = "0" Texture="nham"/>
+        <stadium Name = "nottingham"	 	Day = "1" 	Night = "0"	Sunny = "1"	Overcast = "1"	Wet = "1" Normal = "1" Dry ="0" Hard ="1" Damp="1" Dusty="1" Green="1"	Hot = "0" Warm = "1" Cool = "1" Mild = "1" Humid = "0" Texture="nott"/>
+        <stadium Name = "southampton"	Day = "1" 	Night = "0"	Sunny = "1"	Overcast = "1"	Wet = "1" Normal = "1" Dry ="0" Hard ="1" Damp="1" Dusty="1" Green="1"	Hot = "0" Warm = "1" Cool = "1" Mild = "1" Humid = "0" Texture="sham"/>
+        <stadium Name = "taunton"	 		Day = "1" 	Night = "0"	Sunny = "1"	Overcast = "1"	Wet = "1" Normal = "1" Dry ="0" Hard ="1" Damp="1" Dusty="1" Green="1"	Hot = "0" Warm = "1" Cool = "1" Mild = "1" Humid = "0" Texture="tntn"/>
+        <stadium Name = "the oval"	 		Day = "1" 	Night = "0"	Sunny = "1"	Overcast = "1"	Wet = "1" Normal = "1" Dry ="0" Hard ="1" Damp="1" Dusty="1" Green="1"	Hot = "0" Warm = "1" Cool = "1" Mild = "1" Humid = "0" Texture="oval"/>
+        <stadium Name = "worcester"		Day = "1" 	Night = "0"	Sunny = "1"	Overcast = "1"	Wet = "1" Normal = "1" Dry ="0" Hard ="1" Damp="1" Dusty="1" Green="1"	Hot = "0" Warm = "1" Cool = "1" Mild = "1" Humid = "0" Texture="worc"/>
+
+        <stadium Name = "eden_gardens"			Day = "1" 	Night = "1"	Sunny = "1"	Overcast = "0"	Wet = "0" Normal = "1" Dry ="1" Hard ="0" Damp="0" Dusty="1" Green="0"	Hot = "1" Warm = "1" Cool = "0" Mild = "0" Humid = "1" Texture="kolk"/>	
+
+        <stadium Name = "dhaka"	 			Day = "1" 	Night = "1"	Sunny = "1"	Overcast = "0"	Wet = "0" Normal = "1" Dry ="1" Hard ="0" Damp="0" Dusty="1" Green="0"	Hot = "1" Warm = "1" Cool = "0" Mild = "0" Humid = "1" Texture="dhka"/>
+        <stadium Name = "sharjah"	 		Day = "1" 	Night = "1"	Sunny = "1"	Overcast = "0"	Wet = "0" Normal = "1" Dry ="1" Hard ="0" Damp="0" Dusty="1" Green="0"	Hot = "1" Warm = "1" Cool = "0" Mild = "0" Humid = "1" Texture="shar"/>		
+	
+        <stadium Name = "auckland"	 		Day = "1" 	Night = "1"	Sunny = "1"	Overcast = "1"	Wet = "1" Normal = "1" Dry ="0" Hard ="1" Damp="1" Dusty="1" Green="1"	Hot = "0" Warm = "1" Cool = "1" Mild = "1" Humid = "0" Texture="auck"/>		
+        <stadium Name = "christchurch"	Day = "1" 	Night = "1"	Sunny = "1"	Overcast = "1"	Wet = "1" Normal = "1" Dry ="0" Hard ="1" Damp="1" Dusty="1" Green="1"	Hot = "0" Warm = "1" Cool = "1" Mild = "1" Humid = "0" Texture="crst"/>		
+
+       <stadium Name = "faisalabad"	 	Day = "1" 	Night = "0"	Sunny = "1"	Overcast = "0"	Wet = "0" Normal = "1" Dry ="1" Hard ="0" Damp="0" Dusty="1" Green="0"	Hot = "1" Warm = "1" Cool = "0" Mild = "0" Humid = "1" Texture="fais"/>	
+   
+        <stadium Name = "kolkata"	 	Day = "1" 	Night = "1"	Sunny = "1"	Overcast = "0"	Wet = "0" Normal = "1" Dry ="1" Hard ="1" Damp="0" Dusty="1" Green="1"	Hot = "1" Warm = "1" Cool = "1" Mild = "1" Humid = "0" Texture="cape"/>
+        <stadium Name = "dhaka"	Day = "1" 	Night = "1"	Sunny = "1"	Overcast = "0"	Wet = "0" Normal = "1" Dry ="1" Hard ="1" Damp="0" Dusty="1" Green="1"	Hot = "1" Warm = "1" Cool = "1" Mild = "1" Humid = "0" Texture="jbrg"/>
+
+        <stadium Name = "colombo"	 	 		Day = "1" 	Night = "0"	Sunny = "1"	Overcast = "0"	Wet = "0" Normal = "1" Dry ="1" Hard ="0" Damp="0" Dusty="1" Green="0"	Hot = "1" Warm = "1" Cool = "0" Mild = "0" Humid = "1" Texture="kndy"/>
+
+        <stadium Name = "barbados"		Day = "1" 	Night = "0"	Sunny = "1"	Overcast = "0"	Wet = "1" Normal = "1" Dry ="1" Hard ="1" Damp="0" Dusty="1" Green="1" 	Hot = "1" Warm = "1" Cool = "0" Mild = "0" Humid = "1" Texture="barb"/>
+
+        <stadium Name = "kandy"	 		Day = "1" 	Night = "0"	Sunny = "1"	Overcast = "0"	Wet = "0" Normal = "1" Dry ="1" Hard ="1" Damp="0" Dusty="1" Green="1"	Hot = "1" Warm = "1" Cool = "1" Mild = "1" Humid = "0" Texture="harr"/>
+</WeatherRestrict>
+

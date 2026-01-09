@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="us-ascii" standalone="no" ?>
+<hbtool>
+    <hbtoolinfo>
+        <creator>Rugby Schedule Generation</creator>
+        <version>v 0.03</version>
+        <created>April 4, 2006</created>
+    </hbtoolinfo>
+    <tournament name="World Championship 2007" rounds="1" teams="16" locations="6" locationdata="\\W2kserver\Cricket2006\data\cmn\xml\Config\stadiuminfo.xml" teamdata="\\W2kserver\Cricket2006\data\cmn\xml\Config\teaminfo.xml">
+        <locations>
+		  <location id="0" alias="Eden Kolkata" Index="4" />
+		  <location id="1" alias="Dhaka" Index="5" />
+		  <location id="2" alias="Asgiriya Kandy" Index="7" />
+           	  <location id="3" alias="Chittagong" Index="3" />
+		  <location id="4" alias="Lahore" Index="2" />
+		  <location id="5" alias="Mohali" Index="6" />
+        </locations>
+        <teams>
+	   	  <team id="0" alias="Bermuda" Index="59" />
+	   	  <team id="1" alias="New Zealand" Index="23" />
+           	  <team id="2" alias="Kenya" Index="15" />
+            	  <team id="3" alias="Australia" Index="0" />
+
+           	  <team id="4" alias="Canada" Index="3" />
+	   	  <team id="5" alias="Sri Lanka" Index="32" />
+           	  <team id="6" alias="Zimbabwe" Index="43" />
+            	  <team id="7" alias="Pakistan" Index="27" />
+
+           	  <team id="8" alias="South Africa" Index="30" />
+           	  <team id="9" alias="Netherlands" Index="21" />
+           	  <team id="10" alias="Scotland" Index="61" />
+           	  <team id="11" alias="West Indies" Index="39" />
+
+           	  <team id="12" alias="Bangladesh" Index="1" />
+            	  <team id="13" alias="India" Index="13" />
+           	  <team id="14" alias="England" Index="7" />
+          	  <team id="15" alias="Ireland" Index="60" />
+       	</teams>
+        <round id="0">
+            		<pool games="6" id="0">
+                <game id="0" location="0" hometeam="1" awayteam="0" year="2011" month="2" day="21" night="1" overs="2" />
+                <game id="1" location="5" hometeam="3" awayteam="2" year="2011" month="2" day="24" night="1" overs="2" />
+                <game id="2" location="1" hometeam="0" awayteam="2" year="2011" month="2" day="27" night="1" overs="2" />
+                <game id="3" location="3" hometeam="3" awayteam="1" year="2011" month="2" day="2" night="1" overs="2" />
+                <game id="4" location="3" hometeam="3" awayteam="0" year="2011" month="3" day="6" night="1" overs="2" />
+                <game id="5" location="4" hometeam="1" awayteam="2" year="2011" month="3" day="8" night="1" overs="2" />
+            </pool>
+			<pool games="6" id="1">
+                <game id="0" location="4" hometeam="7" awayteam="4" year="2011" month="2" day="21" night="1" overs="2" />
+                <game id="1" location="2" hometeam="5" awayteam="6" year="2011" month="2" day="23" night="1" overs="2" />
+                <game id="2" location="2" hometeam="5" awayteam="4" year="2011" month="2" day="26" night="1" overs="2" />
+                <game id="3" location="1" hometeam="6" awayteam="4" year="2011" month="3" day="1" night="1" overs="2" />
+                <game id="4" location="2" hometeam="7" awayteam="5" year="2011" month="3" day="5" night="1" overs="2" />
+                <game id="5" location="3" hometeam="7" awayteam="6" year="2011" month="3" day="8" night="1" overs="2" />
+            </pool>
+			<pool games="6" id="2">
+                <game id="0" location="5" hometeam="8" awayteam="9" year="2011" month="2" day="20" night="1" overs="2" />
+                <game id="1" location="4" hometeam="11" awayteam="10" year="2011" month="2" day="22" night="1" overs="2" />
+                <game id="2" location="3" hometeam="8" awayteam="11" year="2011" month="2" day="26" night="1" overs="2" />
+                <game id="3" location="2" hometeam="10" awayteam="9" year="2011" month="2" day="28" night="1" overs="2" />
+                <game id="4" location="1" hometeam="8" awayteam="10" year="2011" month="3" day="4" night="1" overs="2" />
+                <game id="5" location="1" hometeam="11" awayteam="9" year="2011" month="3" day="7" night="1" overs="2" />
+            </pool>
+			<pool games="6" id="3">
+                <game id="0" location="1" hometeam="13" awayteam="12" year="2011" month="2" day="19" night="1" overs="2" />
+                <game id="1" location="0" hometeam="14" awayteam="15" year="2011" month="2" day="22" night="1" overs="2" />
+                <game id="2" location="3" hometeam="12" awayteam="15" year="2011" month="2" day="25" night="1" overs="2" />
+                <game id="3" location="0" hometeam="13" awayteam="14" year="2011" month="2" day="28" night="1" overs="2" />
+                <game id="4" location="1" hometeam="14" awayteam="12" year="2011" month="3" day="3" night="1" overs="2" />
+                <game id="5" location="5" hometeam="13" awayteam="15" year="2011" month="3" day="7" night="1" overs="2" />
+            </pool>
+        </round>
+	<round id="1">
+	<game id="0" location="0" hometeam="1" awayteam="8" year="2011" month="3" day="10" night="1" overs="2" />
+	<game id="1" location="3" hometeam="2" awayteam="3" year="2011" month="3" day="10" night="1" overs="2" />
+	<game id="2" location="3" hometeam="8" awayteam="5" year="2011" month="3" day="11" night="1" overs="2" />
+	<game id="3" location="1" hometeam="7" awayteam="6" year="2011" month="3" day="11" night="1" overs="2" />
+	<game id="4" location="1" hometeam="1" awayteam="4" year="2011" month="3" day="12" night="1" overs="2" />
+	<game id="5" location="4" hometeam="8" awayteam="3" year="2011" month="3" day="13" night="1" overs="2" />
+	<game id="6" location="5" hometeam="4" awayteam="5" year="2011" month="3" day="14" night="1" overs="2" />
+	<game id="7" location="5" hometeam="7" awayteam="2" year="2011" month="3" day="15" night="1" overs="2" />
+	<game id="8" location="4" hometeam="6" awayteam="3" year="2011" month="3" day="15" night="1" overs="2" />
+	<game id="9" location="2" hometeam="4" awayteam="2" year="2011" month="3" day="16" night="1" overs="2" />
+	<game id="10" location="0" hometeam="1" awayteam="6" year="2011" month="3" day="17" night="1" overs="2" />
+	<game id="11" location="2" hometeam="7" awayteam="5" year="2011" month="3" day="18" night="1" overs="2" />
+	<game id="12" location="2" hometeam="8" awayteam="2" year="2011" month="3" day="19" night="1" overs="2" />
+	<game id="13" location="1" hometeam="6" awayteam="4" year="2011" month="3" day="20" night="1" overs="2" />
+	<game id="14" location="3" hometeam="3" awayteam="5" year="2011" month="3" day="20" night="1" overs="2" />
+	<game id="15" location="1" hometeam="1" awayteam="7" year="2011" month="3" day="21" night="1" overs="2" />
+	<game id="16" location="3" hometeam="2" awayteam="5" year="2011" month="3" day="22" night="1" overs="2" />
+	<game id="17" location="5" hometeam="4" awayteam="7" year="2011" month="3" day="23" night="1" overs="2" />
+	<game id="18" location="4" hometeam="1" awayteam="3" year="2011" month="3" day="23" night="1" overs="2" />
+	<game id="19" location="4" hometeam="2" awayteam="6" year="2011" month="3" day="24" night="1" overs="2" />
+	<game id="20" location="5" hometeam="7" awayteam="3" year="2011" month="3" day="24" night="1" overs="2" />
+	<game id="21" location="1" hometeam="8" awayteam="4" year="2011" month="3" day="25" night="1" overs="2" />
+	<game id="22" location="0" hometeam="1" awayteam="5" year="2011" month="3" day="25" night="1" overs="2" />
+	<game id="23" location="2" hometeam="8" awayteam="6" year="2011" month="3" day="26" night="1" overs="2" />
+        </round>
+	<round id="2">
+	<game id="0" location ="2" hometeam="0" awayteam="0" year="2011" month="3" day="29" night="1" overs="2" />
+	<game id="1" location ="5" hometeam="0" awayteam="0" year="2011" month="3" day="30" night="1" overs="2" />
+        </round>
+	<round id="3">
+	<game id="0" location="0" hometeam="0" awayteam="0" year="2011" month="4" day="2" night="1" overs="2" />
+        </round>
+    </tournament>
+</hbtool>

@@ -1,0 +1,13 @@
+These files are needed along with Zaxotes' 150 bat pack.
+Install the 150 bat pack before you move these files.
+
+Place all 6 files in your Cricket 07 root directory.
+
+
+Bats and their fsh file names:
+
+AS V3 Red - b94eed52fb49c49d6aacd06e425133b8.fsh
+BDM Dynamic Power - 51f7bb53475b0e4dbc409b23cc949344.fsh
+Plain Bat - ed7392405b62c0395ccb24bedddc60c9.fsh
+Reebok Zigtech - 2277b1480b316d7948135716fc26a310
+SG Sonny Tonny - 6795cae7db03673022d2a39ba3e7084b

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?> 
+<config>
+	<stadiums>
+		<stadium name="Lahore" location="lahore" id="2" sky="1" ScoreboardType="0"/>
+		<stadium name="Auckland" location="auckland" id="49" sky="1" ScoreboardType="1"/>
+		<stadium name="Barbados" location="barbados" id="34" sky="1" ScoreboardType="0"/>
+		<stadium name="Birmingham" location="birmingham" id="15" sky="2" ScoreboardType="0"/>
+		<stadium name="Chittagong" location="chittagong" id="3" sky="2" ScoreboardType="1"/>
+		<stadium name="Bristol" location="bristol" id="14" sky="2" ScoreboardType="0"/>
+		<stadium name="Canterbury" location="canterbury" id="16" sky="2" ScoreboardType="0"/>
+		<stadium name="Kolkata" location="kolkata" id="30" sky="1" ScoreboardType="1"/>
+		<stadium name="Cardiff" location="cardiff" id="17" sky="1" ScoreboardType="0"/>
+		<stadium name="Chelmsford" location="chelmsford" id="18" sky="1" ScoreboardType="1"/>
+		<stadium name="Chester_Le_Street" location="chester_le_street" id="19" sky="1" ScoreboardType="0"/>
+		<stadium name="Christchurch" location="christchurch" id="50" sky="1" ScoreboardType="1"/>
+		<stadium name="Derby" location="derby" id="20" sky="1" ScoreboardType="0"/>
+		<stadium name="Dhaka" location="dhaka" id="53" sky="1" ScoreboardType="0"/>
+		<stadium name="Faisalabad" location="faisalabad" id="40" sky="2" ScoreboardType="1"/>
+		<stadium name="Kandy" location="kandy" id="46" sky="2" ScoreboardType="1"/>
+		<stadium name="Asgiriya Kandy" location="asgiriya kandy" id="7" sky="1" ScoreboardType="1"/>
+		<stadium name="Hove" location="hove" id="21" sky="1" ScoreboardType="0"/>
+		<stadium name="Dhaka" location="Dhaka" id="31" sky="1" ScoreboardType="1"/>
+		<stadium name="Colombo" location="colombo" id="43" sky="1" ScoreboardType="0"/>
+		<stadium name="Eden_Gardens" location="eden_gardens" id="37" sky="1" ScoreboardType="0"/>
+		<stadium name="Leeds" location="leeds" id="10" sky="2" ScoreboardType="0"/>
+		<stadium name="Leicester" location="leicester" id="22" sky="1" ScoreboardType="0"/>
+		<stadium name="Lords" location="lords" id="11" sky="1" ScoreboardType="1"/>
+		<stadium name="Manchester" location="manchester" id="24" sky="1" ScoreboardType="0"/>
+		<stadium name="Eden Kolkata" location="eden kolkata" id="4" sky="1" ScoreboardType="1"/>
+		<stadium name="Northampton" location="northampton" id="23" sky="1" ScoreboardType="0"/>
+		<stadium name="Nottingham" location="nottingham" id="12" sky="2" ScoreboardType="0"/>
+		<stadium name="Mirpur Dhaka" location="mirpur dhaka" id="5" sky="2" ScoreboardType="0"/>
+		<stadium name="Sharjah" location="sharjah" id="54" sky="1" ScoreboardType="0"/>
+		<stadium name="Southampton" location="southampton" id="25" sky="1" ScoreboardType="1"/>
+		<stadium name="Mohali" location="mohali" id="6" sky="2" ScoreboardType="1"/>
+		<stadium name="Taunton" location="taunton" id="26" sky="1" ScoreboardType="1"/>
+		<stadium name="The_Oval" location="the_oval" id="13" sky="2" ScoreboardType="0"/>
+		<stadium name="Training" location="training" id="55" sky="1" ScoreboardType="1"/>
+		<stadium name="Worcester" location="worcester" id="27" sky="1" ScoreboardType="0"/>
+	</stadiums>
+</config>

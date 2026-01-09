@@ -1,0 +1,38 @@
+<fieldingoption>
+    <player id="Fielder_0">
+        <startpos x="2.169154" y="1.189055" />
+        <sequence name="Basic04b.anm" />
+    </player>
+    <player id="Fielder_1">
+        <startpos x="2.154229" y="-0.957712" />
+        <sequence name="Basic04b.anm" />
+    </player>
+    <player id="Fielder_2">
+        <startpos x="-2.315920" y="1.340796" />
+        <sequence name="Basic04b.anm" />
+    </player>
+    <player id="Fielder_3">
+        <startpos x="0.447761" y="2.432836" />
+        <sequence name="Slip01.anm" />
+    </player>
+    <player id="Fielder_4">
+        <startpos x="0.263682" y="-6.228856" />
+        <sequence name="Basic04b.anm" />
+    </player>
+    <player id="Fielder_5">
+        <startpos x="-2.328358" y="-0.885572" />
+        <sequence name="Basic04b.anm" />
+    </player>
+    <player id="Fielder_6">
+        <startpos x="-4.813433" y="-3.925373" />
+        <sequence name="Basic04b.anm" />
+    </player>
+    <player id="Fielder_7">
+        <startpos x="6.902985" y="0.333333" />
+        <sequence name="Basic04b.anm" />
+    </player>
+    <player id="Fielder_8">
+        <startpos x="-4.716418" y="4.519900" />
+        <sequence name="Basic04b.anm" />
+    </player>
+</fieldingoption>

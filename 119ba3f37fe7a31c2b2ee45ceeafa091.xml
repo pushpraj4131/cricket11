@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="us-ascii" standalone="no" ?>
+<hbstool>
+    <hbstoolinfo>
+        <creator>HbsCsv2Xml</creator>
+        <version>0.01</version>
+        <created>2004.10.09.19.31.34</created>
+    </hbstoolinfo>
+    <Project>
+        <stadium Index="1" CodeId="START_AUSTRALIA" Name="" FullName="" Floodlights="No"  Icon="c_australia" Location="na" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+        <stadium Index="2" CodeId="STADIUM_LAHORE" Name="Lahore" FullName="Lahore" Floodlights="No" Icon="sadelai" Location="South Australia" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+        <stadium Index="3" CodeId="STADIUM_CHITTAGONG" Name="Chittagong" FullName="Chittagong" Floodlights="No" Icon="sbrisb" Location="Western Australia" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+        <stadium Index="4" CodeId="STADIUM_EDEN KOLKATA" Name="Eden Kolkata" FullName="Eden Kolkata" Floodlights="No" Icon="smelbrn" Location="Western Australia" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+        <stadium Index="5" CodeId="STADIUM_MIRPUR DHAKA" Name="Mirpur Dhaka" FullName="Mirpur Dhaka" Floodlights="No" Icon="sperth" Location="Western Australia" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+        <stadium Index="6" CodeId="STADIUM_MOHALI" Name="Mohali" FullName="Mohali" Floodlights="No" Icon="ssydney" Location="Western Australia" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+        <stadium Index="7" CodeId="STADIUM_ASGIRIYA KANDY" Name="Asgiriya Kandy" FullName="Asgiriya Kandy" Floodlights="No" Icon="shobart" Location="Western Australia" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+	    <stadium Index="8" CodeId="END_AUSTRALIA" Name="" FullName="" Floodlights="No" Icon="c_australia" Location="na" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+        <stadium Index="9" CodeId="START_ENGLAND" Name="" FullName="" Floodlights="No" Icon="c_england" Location="na" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+        <stadium Index="10" CodeId="STADIUM_LEEDS" Name="Leeds" FullName="Leeds" Floodlights="No" Icon="sleeds" Location="South Australia" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+        <stadium Index="11" CodeId="STADIUM_LORDS" Name="Lord's" FullName="Lord's" Floodlights="No" Icon="slords" Location="Western Australia" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+        <stadium Index="12" CodeId="STADIUM_NOTTINGHAM" Name="Nottingham" FullName="Nottingham" Floodlights="No" Icon="snoting" Location="Western Australia" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+        <stadium Index="13" CodeId="STADIUM_THE_OVAL" Name="The Oval" FullName="The Oval" Floodlights="No" Icon="soval" Location="Western Australia" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+        <stadium Index="14" CodeId="STADIUM_BRISTOL" Name="Bristol" FullName="Bristol" Floodlights="No" Icon="sbristo" Location="Western Australia" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+        <stadium Index="15" CodeId="STADIUM_BIRMINGHAM" Name="Birmingham" FullName="Birmingham" Floodlights="No" Icon="sbirmin" Location="Western Australia" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+        <stadium Index="16" CodeId="STADIUM_CANTERBURY" Name="Canterbury" FullName="Canterbury" Floodlights="No" Icon="scanter" Location="Western Australia" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+        <stadium Index="17" CodeId="STADIUM_CARDIFF" Name="Cardiff" FullName="Cardiff" Floodlights="No" Icon="scardif" Location="Western Australia" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+        <stadium Index="18" CodeId="STADIUM_CHELMSFORD" Name="Chelmsford" FullName="Chelmsford" Floodlights="No" Icon="schelms" Location="Western Australia" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+        <stadium Index="19" CodeId="STADIUM_CHESTER_LE_STREET" Name="Chester-Le-Street" FullName="Chester-Le-Street" Floodlights="No" Icon="scheste" Location="Western Australia" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="20" CodeId="STADIUM_DERBY" Name="Derby" FullName="Derby" Floodlights="No" Icon="sderby" Location="Western Australia" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="21" CodeId="STADIUM_HOVE" Name="Hove" FullName="Hove" Floodlights="No" Icon="shove" Location="Western Australia" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="22" CodeId="STADIUM_LEICESTER" Name="Leicester" FullName="Leicester" Floodlights="No" Icon="sleices" Location="Western Australia" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="23" CodeId="STADIUM_NORTHAMPTON" Name="Northampton" FullName="Northampton" Floodlights="No" Icon="snrtham" Location="Western Australia" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="24" CodeId="STADIUM_MANCHESTER" Name="Manchester" FullName="Manchester" Floodlights="No" Icon="smanche" Location="Western Australia" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="25" CodeId="STADIUM_SOUTHAMPTON" Name="Southampton" FullName="Southampton" Floodlights="No" Icon="ssthham" Location="Western Australia" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="26" CodeId="STADIUM_TAUNTON" Name="Taunton" FullName="Taunton" Floodlights="No" Icon="staunto" Location="Western Australia" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="27" CodeId="STADIUM_WORCESTER" Name="Worcester" FullName="Worcester" Floodlights="No" Icon="sworces" Location="Western Australia" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="28" CodeId="END_ENGLAND" Name="" FullName="" Floodlights="" Icon="" Location="" EndNames="" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="29" CodeId="START_SOUTH_AFRICA" Name="South Africa" FullName="South Africa" Floodlights="No" Icon="s_southafrica" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="30" CodeId="STADIUM_KOLKATA" Name="Kolkata" FullName="Kolkata" Floodlights="No" Icon="scapetw" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="31" CodeId="STADIUM_DHAKA" Name="Dhaka" FullName="Dhaka" Floodlights="No" Icon="sjohann" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="32" CodeId="END_SOUTH_AFRICA" Name="" FullName="" Floodlights="No" Icon="s_southafrica" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="33" CodeId="START_WEST_INDIES" Name="" FullName="" Floodlights="No" Icon="s_southafrica" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="34" CodeId="STADIUM_BARBADOS" Name="Barbados" FullName="Barbados" Floodlights="No" Icon="sbarbad" Location="West Indies" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="35" CodeId="END_WEST_INDIES" Name="" FullName="" Floodlights="No" Icon="s_southafrica" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="36" CodeId="START_INDIA" Name="" FullName="" Floodlights="No" Icon="s_india" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="37" CodeId="STADIUM_EDEN_GARDENS" Name="eden_gardens" FullName="Eden_Gardens" Floodlights="No" Icon="skolkat" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="38" CodeId="END_INDIA" Name="" FullName="" Floodlights="No" Icon="s_india" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="39" CodeId="START_PAKISTAN" Name="" FullName="" Floodlights="No" Icon="s_india" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="40" CodeId="STADIUM_FAISALABAD" Name="Faisalabad" FullName="Faisalabad" Floodlights="No" Icon="sfaisal" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="41" CodeId="END_PAKISTAN" Name="" FullName="" Floodlights="No" Icon="s_india" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="42" CodeId="START_SRI_LANKA" Name="" FullName="" Floodlights="No" Icon="s_india" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="43" CodeId="STADIUM_COLOMBO" Name="Colombo" FullName="Colombo" Floodlights="No" Icon="skandy" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="44" CodeId="END_SRI_LANKA" Name="" FullName="" Floodlights="No" Icon="s_india" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="45" CodeId="START_IMBABWE" Name="" FullName="" Floodlights="No" Icon="s_india" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="46" CodeId="STADIUM_KANDY" Name="Kandy" FullName="Kandy" Floodlights="No" Icon="sharare" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="47" CodeId="END_ZIMBABWE" Name="" FullName="" Floodlights="No" Icon="s_india" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="48" CodeId="START_NEW_ZEALAND" Name="" FullName="" Floodlights="No" Icon="s_india" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="49" CodeId="STADIUM_AUCKLAND" Name="Auckland" FullName="Auckland" Floodlights="No" Icon="sauckla" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="50" CodeId="STADIUM_CHRISTCHURCH" Name="Christchurch" FullName="Christchurch" Floodlights="No" Icon="schrist" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="51" CodeId="END_NEW_ZEALAND" Name="" FullName="" Floodlights="No" Icon="s_india" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="52" CodeId="START_MISC" Name="" FullName="" Floodlights="No" Icon="s_india" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="53" CodeId="STADIUM_DHAKA" Name="dhaka" FullName="dhaka" Floodlights="No" Icon="sdhaka" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="54" CodeId="STADIUM_SHARJAH" Name="Sharjah" FullName="Sharjah" Floodlights="No" Icon="ssharja" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="55" CodeId="STADIUM_TRAINING" Name="Training" FullName="Training" Floodlights="No" Icon="strain" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+		<stadium Index="56" CodeId="END_MISC" Name="" FullName="" Floodlights="No" Icon="s_india" Location="South Africa" EndNames="na" Capacity="na" Established="na" FirstTest="na" FirstODI="na" />
+	</Project>
+</hbstool>
